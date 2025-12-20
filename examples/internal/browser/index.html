@@ -1,22 +1,20 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <script type="application/javascript" src="bower_components/swagger-js/browser/swagger-client.min.js"></script>
-    <script type="application/javascript">
-      window.client = new SwaggerClient({
-        url: "http://localhost:8080/openapiv2/echo_service.swagger.json",
-        success: function() {
-          client.EchoService.Echo(
-              {id: "foo"},
-              {responseContentType: "application/json"},
-              function(data) {
-                document.getElementById("echoBack").innerHTML = data.obj.id;
-              });
-        }
-      })
-    </script>
-  </head>
-  <body>
-    <div id="echoBack"></div>
-  </body>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Swagger UI</title>
+  <link rel="stylesheet" type="text/css" href="./node_modules/swagger-ui-dist/swagger-ui.css" />
+  <link rel="stylesheet" type="text/css" href="./node_modules/swagger-ui-dist/index.css" />
+  <link rel="icon" type="image/png" href="./node_modules/swagger-ui-dist/favicon-32x32.png" sizes="32x32" />
+  <link rel="icon" type="image/png" href="./node_modules/swagger-ui-dist/favicon-16x16.png" sizes="16x16" />
+</head>
+
+<body>
+  <div id="swagger-ui"></div>
+  <script src="./node_modules/swagger-ui-dist/swagger-ui-bundle.js" charset="UTF-8"> </script>
+  <script src="./node_modules/swagger-ui-dist/swagger-ui-standalone-preset.js" charset="UTF-8"> </script>
+  <script src="./swagger-initializer.js" charset="UTF-8"> </script>
+</body>
+
 </html>

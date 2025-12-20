@@ -4,23 +4,12 @@ This directory contains an example use of gRPC-Gateway with web browsers.
 The following commands automatically runs integration tests with phantomjs.
 
 ```shell-session
-$ npm install -g gulp-cli
-$ npm install
+$ pnpm add -g gulp-cli
+$ pnpm install
 $ gulp
 ```
 
 ## Other examples
-
-### Very simple example
-
-Run
-
-```shell-session
-$ gulp bower
-$ gulp backends
-```
-
-then, open `index.html`.
 
 ### Integration test with your browser
 
