@@ -1,0 +1,19 @@
+{
+  "name": "jasmine",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "jasmine"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.23.0",
+  "devDependencies": {
+    "gulp": "^5.0.1",
+    "jasmine": "^5.13.0",
+    "jasmine-browser-runner": "^3.0.0",
+    "jasmine-core": "^5.13.0"
+  }
+}

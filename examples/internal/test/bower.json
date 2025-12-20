@@ -1,0 +1,38 @@
+{
+  "name": "grpc-gateway-example-browser",
+  "description": "Example use of gRPC-Gateway from browser",
+  "main": "index.js",
+  "authors": [
+    "Yuki Yugui Sonoda <yugui@gengo.com>"
+  ],
+  "license": "SEE LICENSE IN LICENSE file",
+  "homepage": "https://github.com/grpc-ecosystem/grpc-gateway",
+  "private": true,
+  "dependencies": {
+    "swagger-ui": "~> 5.31"
+  },
+  "ignore": [
+    ".*",
+    "config/",
+    "dev-helpers/",
+    "docker/",
+    "docs/",
+    "flavors/",
+    "release/",
+    "src/",
+    "swagger-ui-dist-package/",
+    "test/",
+    "webpack/",
+    "Dockerfile",
+    "LICENSE",
+    "DOTICE",
+    "README.md",
+    "SECURITY.md",
+    "babel.config.js",
+    "composer.json",
+    "cypress.config.js",
+    "package*",
+    "snap*",
+    "sty*"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "swagger-ui",
+  "homepage": "https://github.com/wordnik/swagger-ui",
+  "version": "5.31.0",
+  "_release": "5.31.0",
+  "_resolution": {
+    "type": "version",
+    "tag": "v5.31.0",
+    "commit": "61dddd44389bf25922639afd682f50b8a0fb5cf4"
+  },
+  "_source": "https://github.com/wordnik/swagger-ui.git",
+  "_target": "~> 5.31",
+  "_originalSource": "swagger-ui"
+}
