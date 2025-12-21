@@ -1,3 +1,18 @@
-/bower_components
-/node_modules
+_output/
+.idea
+.vscode
+
+# Bazel.
+bazel-bin
+bazel-genfiles
+bazel-grpc-gateway
+bazel-out
+bazel-testlogs
+
+# Go vendor directory
+vendor
+
+# Generated travis files
+.travis.yml
+
 .DS_Store
