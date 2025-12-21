@@ -16,3 +16,4 @@ vendor
 .travis.yml
 
 .DS_Store
+**/.DS_Store
